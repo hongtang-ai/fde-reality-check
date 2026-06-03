@@ -43,7 +43,7 @@ Outputs: `figures/*.png`, `reports/simulation_summary.csv`
 This MVP simulates four deployment patterns. The point is **not** to predict real outcomes, but to visualize how different deployment logics affect pseudo-closure risk.
 
 | Pattern | Deployment Logic | Operational Result |
-|---------|------------------|-------------------|
+| --- | --- | --- |
 | **Aggressive FDE Push** | Capital/FDE pressure accelerates rollout | Deployment rises faster than organizational absorption |
 | **White-Box Auxiliary Deployment** | AI starts as low-risk assistance with visible employee benefit | Adoption and operational closure grow more steadily |
 | **6S-Style Formalism** | Campaign-style launch with surveys, offices, checklists, and reporting | Visible activity does not become sustained operational routine |
@@ -62,7 +62,7 @@ Q(t) = D(t) - O(t)
 \]
 
 | Symbol | Meaning |
-|--------|---------|
+| --- | --- |
 | \(D(t)\) | **Deployment Closure** — integration, demos, dashboards, workflow setup, FDE activity |
 | \(O(t)\) | **Operational Closure** — sustained frontline use, feedback, responsibility, real absorption |
 | \(Q(t)\) | **Pseudo-Closure Gap** — deployment ahead of operations |
@@ -74,7 +74,7 @@ Z(t) = w(t) \cdot x(t)
 \]
 
 | Symbol | Meaning |
-|--------|---------|
+| --- | --- |
 | \(Z(t)\) | **Dynamic Strategic Anchor** — where the project is effectively pointed |
 | \(w(t)\) | Current strategy weights |
 | \(x(t)\) | Current organizational state |
@@ -139,7 +139,9 @@ For teams that need to distinguish technical rollout from operational absorption
 
 ### For Individuals Exploring FDE Careers
 
-FDE is not just prompt engineering, agent demos, or API integration.
+If you are exploring FDE as a career path, this project shows why the role is not just prompt engineering, agent demos, or API integration. The hard part is turning deployment into operational closure.
+
+For engineers, consultants, industrial practitioners, and independent builders, this can act as a reality check before entering AI deployment work.
 
 If you want to become an FDE, you need to understand why deployments fail after the model works:
 
@@ -177,7 +179,7 @@ Details: [docs/00_project_positioning.md](docs/00_project_positioning.md)
 ## MVP v1.0
 
 | Deliverable | Location |
-|-------------|----------|
+| --- | --- |
 | Mathematical simulation model | [models/operational_closure_model.py](models/operational_closure_model.py) |
 | Dynamic anchor drift | `Z(t) = w(t) · x(t)` in model |
 | Pseudo-closure gap visualization | [figures/02_pseudo_closure_gap.png](figures/02_pseudo_closure_gap.png) |
@@ -197,7 +199,7 @@ Roadmap: [docs/06_tool_roadmap.md](docs/06_tool_roadmap.md) · Release checklist
 ## Planned outputs (framework phase)
 
 | Output | Description |
-|--------|-------------|
+| --- | --- |
 | **Audit framework** | [framework/audit_dimensions.md](framework/audit_dimensions.md) |
 | **Scoring tool** | [framework/scoring_model.md](framework/scoring_model.md) |
 | **Case templates** | [cases/](cases/) |
@@ -223,10 +225,10 @@ prompts/        — build instructions
 
 ## How to read the docs
 
-1. [docs/00_project_positioning.md](docs/00_project_positioning.md) — why FDE is hot and why closure types differ  
-2. [docs/01_fde_core_discussion.md](docs/01_fde_core_discussion.md) — what FDE is and is not  
-3. [docs/02_ai_deployment_vs_6s.md](docs/02_ai_deployment_vs_6s.md) — pseudo-closure and 6S parallel  
-4. [docs/07_mathematical_model.md](docs/07_mathematical_model.md) — MVP model and figures  
+1. [docs/00_project_positioning.md](docs/00_project_positioning.md) — why FDE is hot and why closure types differ
+2. [docs/01_fde_core_discussion.md](docs/01_fde_core_discussion.md) — what FDE is and is not
+3. [docs/02_ai_deployment_vs_6s.md](docs/02_ai_deployment_vs_6s.md) — pseudo-closure and 6S parallel
+4. [docs/07_mathematical_model.md](docs/07_mathematical_model.md) — MVP model and figures
 
 Use `framework/` for assessments. Use `cases/` for structured narratives.
 
@@ -253,11 +255,52 @@ Useful details:
 
 ---
 
+## Release and Sharing
+
+- [MVP v1.0 Release Notes](docs/09_release_notes_v1_0.md)
+- [GitHub Release Draft](docs/github_release_v1_0.md)
+- [External Sharing Snippets](docs/external_sharing_snippets.md)
+- [GitHub Profile Snippet](docs/github_profile_snippet.md)
+
+---
+
+## Search Keywords
+
+This repository may be relevant for searches around:
+
+- FDE
+- Forward Deployed Engineer
+- forward-deployed engineering
+- AI deployment
+- enterprise AI deployment
+- FDE career
+- FDE job transition
+- AI career transition
+- AI consulting
+- AI implementation
+- AI workflow automation
+- AI deployment failure
+- AI pilot failure
+- enterprise AI ROI
+- operational closure
+- pseudo-closure
+- deployment closure
+- workflow absorption
+- frontline adoption
+- replacement fear
+- industrial AI
+- white-box learning
+- 6S-style failure
+- lean management deployment
+- ERP / MES deployment failure
+- digital transformation failure
+
+---
+
 ## Status
 
 | Phase | State |
-|-------|--------|
+| --- | --- |
 | Documentation & audit framework | Complete |
 | MVP v1.0 simulation & figures | Complete |
 | Rule-based checklist / Streamlit | Planned (v1.1+) |
-# fde-reality-check
