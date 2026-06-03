@@ -260,3 +260,4 @@ Useful details:
 | Documentation & audit framework | Complete |
 | MVP v1.0 simulation & figures | Complete |
 | Rule-based checklist / Streamlit | Planned (v1.1+) |
+# fde-reality-check
