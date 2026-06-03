@@ -1,0 +1,5 @@
+scenario,final_D,final_O,final_A,final_R,final_Q,final_Z,final_Z_deploy,final_Z_operational,final_G,max_Q,mean_Q,adaptive_anchor,recommendation
+aggressive_fde_push,0.9,0.2021,0.1772,0.74,0.6979,0.4981,0.831,0.298,0.533,0.6979,0.5015,False,High pseudo-closure risk
+whitebox_auxiliary_deployment,0.8252,0.6659,0.7136,0.18,0.1593,0.7152,0.6976,0.7122,-0.0145,0.1593,0.0143,True,Healthy staged deployment
+six_s_style_formalism,0.91,0.1524,0.4803,0.0149,0.7576,0.5746,0.8198,0.3858,0.4339,0.7576,0.4794,False,High pseudo-closure risk
+adaptive_repair_after_failure,0.87,0.6444,0.6062,0.16,0.2256,0.6128,0.7333,0.6081,0.1252,0.4828,0.3668,True,Repair direction detected
