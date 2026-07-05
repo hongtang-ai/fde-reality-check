@@ -1,26 +1,13 @@
 # OpsClosure / FDE Reality Check
 
-**FDE is hot. But deployment is not operational closure.**
+**→ [README_ENTRY.md](README_ENTRY.md)** — primary landing page. Read this first.
 
-**Before you sell, buy, or join an AI deployment project, understand why AI systems often fail after the demo.**
-
-FDE is becoming one of the hottest roles in AI because deployment has become the bottleneck.
-
-AI companies need enterprise deployment stories.  
-Enterprises need measurable AI ROI.  
-Engineers, consultants, and independent builders are looking for new career paths in the AI transition.
-
-But all three face the same structural risk:
-
-**AI deployment can look successful while operational absorption is failing.**
-
-An AI project can achieve demo closure, reporting closure, dashboard closure, vendor closure, and pilot closure — while still failing to become part of daily work.
-
-**This project models that gap.**
-
-**Will your AI deployment become real operational closure — or another 6S-style pseudo-closure (伪闭环)?**
+[10-second scan](docs/00_10_second_scan.md) · [Attention triggers](docs/00_attention_triggers.md)
 
 ---
+
+<details>
+<summary><strong>Secondary: full repository documentation</strong></summary>
 
 ## Main Figure
 
@@ -84,6 +71,102 @@ When error signals rise (high \(Q\), resistance, fear, weak adoption), the ancho
 **error discovery → anchor shift → strategy update → operational re-evaluation**
 
 Full equations, scenarios, and figure guide: **[docs/07_mathematical_model.md](docs/07_mathematical_model.md)**
+
+---
+
+## Behavioral Closure Deployment
+
+This project now uses **Behavioral Closure Deployment (BCD)** as the public name for its FDE / AI deployment methodology.
+
+BCD distinguishes three layers:
+
+- **Technical Closure** — the system can run.
+- **Formal Closure** — the project was rolled out.
+- **Behavioral Closure** — the organization has absorbed the system into daily work.
+
+The related diagnostic protocol is **Field-to-Closure Protocol (FCP-9)**, a nine-point field diagnosis sequence for moving from site reality toward behavioral closure.
+
+The updated architecture separates FDE closure into **Technical Closure**, **Formal Closure**, and **Behavioral Closure**, then treats **Operational Closure** as the sustained result.
+
+The project aligns mainstream FDE, ontology, transformation, and implementation methods into the closure stack: technical closure, formal closure, behavioral closure, and operational closure.
+
+Read more:
+
+- [Behavioral Closure Deployment](docs/10_behavioral_closure_deployment.md)
+- [Closure Architecture for FDE Deployment](docs/11_closure_architecture.md)
+- [Mainstream Closure Alignment](docs/12_mainstream_closure_alignment.md)
+
+---
+
+## Modeling Framework
+
+This project introduces a structured closure modeling system decomposing deployment into Technical, Formal, Behavioral, and Operational Closure.
+
+- [Modeling Framework v1](docs/13_modeling_framework_v1.md)
+
+---
+
+## Formal Closure Model
+
+This project formalizes BCD into a falsifiable closure model using case-based state vector mapping.
+
+- [Formal Closure Model and Validation Layer](docs/14_closure_formal_model_and_validation.md)
+
+---
+
+## FDE Behavior Failure Model (FDE-BFM)
+
+This project is now strictly focused on diagnosing behavioral failure in FDE deployments where technical and formal success do not translate into behavioral adoption.
+
+- [FDE Behavior Failure Model](docs/15_fde_behavior_failure_model.md)
+
+---
+
+## Field-First FDE Model
+
+This project now strictly prioritizes field behavior as the grounding layer for all FDE deployment modeling.
+
+- [Field-First FDE Model](docs/16_field_first_fde_model.md)
+
+---
+
+## FDE Field Diagnostic Toolkit
+
+This project provides a field-operable diagnostic toolkit to evaluate whether FDE deployments achieve real behavioral adoption.
+
+- [FDE Field Diagnostic Toolkit v1](docs/17_fde_field_diagnostic_toolkit_v1.md)
+
+---
+
+## Behavioral Closure System (BCS)
+
+This project defines a unified field-first behavioral closure system for diagnosing FDE deployment success and failure over time.
+
+- [Behavioral Closure System — Unified FDE Model](docs/18_behavioral_closure_system_unified_fde_model.md)
+
+---
+
+## BCS Case Constraint Layer
+
+This layer uses three empirical case types to constrain the Behavioral Closure System rather than derive it.
+
+- [BCS Case Constraint Layer v1](docs/19_bcs_case_constraint_layer_v1.md)
+
+---
+
+## Empirical Model Pressure Layer
+
+This layer embeds real industrial cases as structural constraints on the Behavioral Closure System.
+
+- [BCS Empirical Model Pressure v1](docs/20_bcs_empirical_model_pressure_v1.md)
+
+---
+
+## Cross-Case Behavioral Phase Diagram
+
+This model projects all FDE and industrial deployment cases into a unified behavioral phase space defined by B(t), M(t), and field fragmentation.
+
+- [Cross-Case Behavioral Phase Diagram v1](docs/21_cross_case_behavioral_phase_diagram_v1.md)
 
 ---
 
@@ -229,6 +312,9 @@ prompts/        — build instructions
 2. [docs/01_fde_core_discussion.md](docs/01_fde_core_discussion.md) — what FDE is and is not
 3. [docs/02_ai_deployment_vs_6s.md](docs/02_ai_deployment_vs_6s.md) — pseudo-closure and 6S parallel
 4. [docs/07_mathematical_model.md](docs/07_mathematical_model.md) — MVP model and figures
+5. [docs/10_behavioral_closure_deployment.md](docs/10_behavioral_closure_deployment.md) — introduces Behavioral Closure Deployment (BCD) and the Field-to-Closure Protocol (FCP-9)
+6. [docs/11_closure_architecture.md](docs/11_closure_architecture.md) — defines the updated three-layer closure architecture: technical closure, formal closure, behavioral closure, and operational closure
+7. [docs/12_mainstream_closure_alignment.md](docs/12_mainstream_closure_alignment.md) — aligns mainstream technical closure and formal closure methods with the BCD behavioral closure layer
 
 Use `framework/` for assessments. Use `cases/` for structured narratives.
 
@@ -294,6 +380,88 @@ This repository may be relevant for searches around:
 - lean management deployment
 - ERP / MES deployment failure
 - digital transformation failure
+- behavioral closure
+- Behavioral Closure Deployment
+- BCD
+- Field-to-Closure Protocol
+- FCP-9
+- field-adaptive deployment
+- frontline feedback
+- stakeholder alignment
+- operational absorption
+- technical closure
+- formal closure
+- closure drift
+- behavioral adoption
+- shadow workflows
+- rollout governance
+- implementation science
+- change management
+- socio-technical systems
+- ontology
+- digital twin
+- enterprise workflow
+- adoption reporting
+- human-in-the-loop
+- observability
+- pilot-to-scale
+- operational routines
+- modeling framework
+- closure dynamics
+- behavioral dynamics
+- deployment closure decomposition
+- pseudo-closure gap
+- behavioral closure gap
+- closure validation
+- falsifiable deployment model
+- case-based state mapping
+- behavioral conversion constraint
+- closure mismatch hypothesis
+- pseudo-closure trap
+- empirical closure analysis
+- FDE failure model
+- behavioral decoupling
+- deployment adoption gap
+- formal success trap
+- pilot false success
+- ontology deployment failure
+- enterprise AI adoption failure
+- field-first modeling
+- field behavior divergence
+- operational reality FDE
+- shadow workflow detection
+- inspection distortion effect
+- compliance vs usage gap
+- field diagnostic toolkit
+- FDE deployment validation tool
+- field signal extraction
+- usage bypass compliance model
+- behavioral adoption evaluation FDE
+- industrial FDE diagnostics
+- behavioral closure system FDE
+- field-first deployment model
+- temporal behavioral drift FDE
+- middle-layer mediation model
+- FDE behavioral failure system
+- deployment behavior closure system
+- case constraint layer
+- empirical constraint modeling FDE
+- failure anchor case ERP FDE
+- neutral field state deployment
+- stable closure boundary conditions
+- behavioral closure validation cases
+- empirical model pressure FDE
+- industrial case constraint BCS
+- ERP behavioral closure failure
+- CI/CD behavioral mediation model
+- factory deployment behavioral drift
+- operational stability maintenance model
+- behavioral phase space FDE
+- cross-case deployment phase diagram
+- mediation pressure phase model
+- industrial behavioral basins
+- ERP phase failure mapping
+- deployment metastable zone model
 
 ---
 
@@ -304,3 +472,5 @@ This repository may be relevant for searches around:
 | Documentation & audit framework | Complete |
 | MVP v1.0 simulation & figures | Complete |
 | Rule-based checklist / Streamlit | Planned (v1.1+) |
+
+</details>
